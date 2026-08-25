@@ -1,0 +1,14 @@
+# Jenkins
+*.log
+
+# Environment files
+.env
+
+# Secrets
+*.secret
+*.key
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
